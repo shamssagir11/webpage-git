@@ -1,0 +1,52 @@
+.large{
+   display: grid;
+   height: 600px;
+   background-color: rgb(251, 254, 254);
+   grid-template-columns: repeat(4 , 1fr);
+   grid-template-rows: 1fr 1fr;
+   gap: 10px;
+   grid-template-areas: "img1 img1 img2 img3" "img1 img1 img4 img5";
+   border-radius: 2px;
+   margin-top: 40px;
+}
+
+.img1{
+    grid-area: img1;
+    background-size: 100% 100%;
+    background-image: url(https://a0.muscache.com/im/pictures/hosting/Hosting-1523861562450588655/original/fc092d58-c199-4259-9b30-b9e8e2ad6f9e.jpeg?im_w=1200);
+
+}
+
+.img2{
+    grid-area: img2;
+    background-size: 100% 100%;
+    background-image: url(https://a0.muscache.com/im/pictures/hosting/Hosting-1523861562450588655/original/f67a3011-36e1-4ab9-811e-b8ff62abcb63.jpeg?im_w=720);
+
+}
+
+.img3{
+    grid-area: img3;
+    background-size: 100% 100%;
+    background-image: url(https://a0.muscache.com/im/pictures/hosting/Hosting-1523861562450588655/original/8ca503ec-3436-448e-9aeb-70224d0251f8.jpeg?im_w=720);
+
+}
+
+.img4{
+    grid-area: img4;
+    background-size: 100% 100%;
+    background-image: url(https://a0.muscache.com/im/pictures/hosting/Hosting-1523861562450588655/original/f8552dab-a0fa-4f3d-9fd0-d71149c6802a.jpeg?im_w=720);
+
+}
+
+.img5{
+    grid-area: img5;
+    background-size: 100% 100%;
+    background-image: url(https://a0.muscache.com/im/pictures/hosting/Hosting-1523861562450588655/original/807b3e9d-2b78-43f7-8e1c-37c45f44d0dd.jpeg?im_w=720);
+
+}
+
+.large .img5 button{
+    display: grid;
+    margin-top: 65%;
+    margin-left: 60%;
+}

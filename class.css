@@ -1,0 +1,156 @@
+.header{
+    width: 100%;
+    height: 700px;
+    background-image: url(https://plus.unsplash.com/premium_photo-1669748157617-a3a83cc8ea23?fm=jpg&q=60&w=3000&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MXx8c2VhJTIwYmVhY2h8ZW58MHx8MHx8fDA%3D);
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.container{
+    width: 700px;
+    height: 500px;
+    background-color: rgb(93, 200, 200);
+    border-radius: 20px;
+}
+
+.box1{
+    height: 100px;
+    width: 100%;
+    /* background-color: brown; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 20px;
+}
+/* 
+h1{
+    font-size: 40px;
+} */
+
+
+.box2{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    margin-top: 10px;
+}
+
+.calabar{
+    width: 550px;
+    height: 40px;
+    background-color: rgb(128, 128, 127);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 15px;
+    color: white;
+}
+
+.search{
+    width: 100px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    border-radius: 15px;
+    color: white;
+    background-color: rgb(112, 112, 6);
+}
+
+.middle{
+    width: 660px;
+    height: 150px;
+    background-color: brown;
+    margin-top: 20px;
+    margin-left: 20px;
+    border-radius: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+img{
+    height: 70px;
+    width: 70px;
+    border-radius: 50%;
+    margin-left: 50px;
+    margin-top: 40px;
+}
+
+.img{
+    /* display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center; */
+
+    width: 50px;
+    height: 50px;
+    margin-bottom: 100px;
+    margin-right: 200px;
+}
+
+.para{
+    margin-right: 200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+}
+
+.para p{
+    color: black;
+}
+
+.para h1{
+    color: rgb(186, 162, 28);
+}
+
+.footer{
+    width: 660px;
+    height: 150px;
+    background-color: aqua;
+    margin-left: 20px;
+    border-radius: 20px;
+    margin-top: 15px;
+    display: flex;
+    gap: 20px;
+    display: flex;
+    justify-content: space-around;
+}
+
+.box3{
+    width: 120px;
+    height: 120px;
+    background-color: red;
+    border-radius: 20px;
+}
+
+.box4{
+    width: 120px;
+    height: 120px;
+    background-color: red;
+    border-radius: 20px;
+}
+
+.box5{
+    width: 120px;
+    height: 120px;
+    background-color: red;
+    border-radius: 20px;
+}
+
+.box6{
+    width: 120px;
+    height: 120px;
+    background-color: red;
+    border-radius: 20px;
+}
+
